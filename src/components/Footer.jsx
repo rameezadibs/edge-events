@@ -1,8 +1,10 @@
 import { motion } from 'framer-motion'
+import { useCookieConsent } from '../hooks/useCookieConsent'
 import './Footer.css'
 
 export default function Footer() {
   const currentYear = new Date().getFullYear()
+  const { openCookieSettings } = useCookieConsent()
 
   const scrollToTop = () => {
     window.scrollTo({ top: 0, behavior: 'smooth' })
@@ -94,6 +96,22 @@ export default function Footer() {
             <span>© {currentYear} THE EDGE EVENTS. ALL RIGHTS RESERVED.</span>
             <span className="bar-sep">|</span>
             <span className="discretion-tag">CONFIDENTIALITY &amp; DISCRETION GUARANTEED</span>
+            <span className="bar-sep">|</span>
+            <a href="/privacy-policy" className="footer-legal-link">
+              PRIVACY POLICY
+            </a>
+            <span className="bar-sep">|</span>
+            <a href="/cookie-policy" className="footer-legal-link">
+              COOKIE POLICY
+            </a>
+            <span className="bar-sep">|</span>
+            <button
+              type="button"
+              className="footer-legal-link footer-legal-btn"
+              onClick={openCookieSettings}
+            >
+              COOKIE SETTINGS
+            </button>
           </div>
 
           <button type="button" className="back-to-top-btn" onClick={scrollToTop}>

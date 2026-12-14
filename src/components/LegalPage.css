@@ -1,0 +1,142 @@
+/* ==========================================================================
+   THE EDGE EVENTS — LEGAL & POLICY PAGES (/cookie-policy, /privacy-policy)
+   Aesthetic: Warm Ivory (#F5F1EA), Charcoal (#111315), Teal (#006696)
+   ========================================================================== */
+
+.legal-page {
+  background-color: #f5f1ea;
+  color: #111315;
+  min-height: 100vh;
+  padding-top: 86px;
+}
+
+.legal-container {
+  width: 100%;
+  max-width: 920px;
+  margin: 0 auto;
+  padding: clamp(48px, 6vw, 88px) clamp(20px, 5vw, 48px) clamp(64px, 8vw, 108px);
+}
+
+.legal-kicker-row {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.legal-kicker {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+  color: #111315;
+}
+
+.legal-kicker-line {
+  width: 64px;
+  height: 1px;
+  background-color: #cbc5bc;
+}
+
+.legal-title {
+  font-family: 'Cormorant Garamond', 'Playfair Display', Georgia, serif;
+  font-size: clamp(2.4rem, 4.6vw, 4rem);
+  font-weight: 400;
+  line-height: 1.08;
+  letter-spacing: -0.02em;
+  color: #111315;
+  margin: 0 0 18px;
+}
+
+.legal-meta {
+  font-size: 12px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #6d7276;
+  margin: 0 0 40px;
+  padding-bottom: 28px;
+  border-bottom: 1px solid rgba(17, 19, 21, 0.12);
+}
+
+.legal-sections {
+  display: flex;
+  flex-direction: column;
+  gap: 36px;
+}
+
+.legal-section h2 {
+  font-family: 'Cormorant Garamond', 'Playfair Display', Georgia, serif;
+  font-size: clamp(1.45rem, 2.2vw, 1.9rem);
+  font-weight: 500;
+  color: #111315;
+  margin: 0 0 12px;
+}
+
+.legal-section p {
+  font-size: 15px;
+  line-height: 1.72;
+  color: #3a3e42;
+  margin: 0 0 12px;
+}
+
+.legal-section p:last-child {
+  margin-bottom: 0;
+}
+
+.legal-section ul {
+  margin: 10px 0 12px;
+  padding-left: 20px;
+  color: #3a3e42;
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+.legal-section li {
+  margin-bottom: 6px;
+}
+
+.legal-link {
+  color: #006696;
+  text-decoration: none;
+  border-bottom: 1px solid rgba(0, 102, 150, 0.35);
+  transition: border-color 0.2s ease, color 0.2s ease;
+}
+
+.legal-link:hover,
+.legal-link:focus-visible {
+  color: #004d73;
+  border-color: #004d73;
+  outline: none;
+}
+
+.legal-actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-top: 16px;
+}
+
+.legal-btn {
+  appearance: none;
+  background-color: #07131c;
+  color: #f5f1ea;
+  border: 1px solid #07131c;
+  border-radius: 2px;
+  padding: 13px 24px;
+  font-family: inherit;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: background-color 0.2s ease, border-color 0.2s ease;
+}
+
+.legal-btn:hover,
+.legal-btn:focus-visible {
+  background-color: #006696;
+  border-color: #006696;
+  outline: 2px solid #006696;
+  outline-offset: 2px;
+}

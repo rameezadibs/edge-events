@@ -1,0 +1,454 @@
+/* ==========================================================================
+   THE EDGE EVENTS — COOKIE CONSENT & PREFERENCES
+   Palette: #07131C (Deep Navy), #F5F1EA (Warm Ivory), #006696 (Teal Accent)
+   ========================================================================== */
+
+.edge-cookie-banner {
+  position: fixed;
+  left: 20px;
+  right: 20px;
+  bottom: 20px;
+  z-index: 9990;
+  max-width: 1280px;
+  margin: 0 auto;
+  background-color: #07131c;
+  color: #f5f1ea;
+  border: 1px solid rgba(245, 241, 234, 0.14);
+  border-radius: 4px;
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.28);
+  padding: 20px 26px;
+}
+
+.edge-cookie-banner-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 28px;
+}
+
+.edge-cookie-copy {
+  flex: 1 1 auto;
+  min-width: 0;
+}
+
+.edge-cookie-heading {
+  margin: 0 0 6px;
+  font-family: 'Cormorant Garamond', 'Playfair Display', Georgia, serif;
+  font-size: 22px;
+  font-weight: 500;
+  letter-spacing: 0.01em;
+  color: #f5f1ea;
+  line-height: 1.2;
+}
+
+.edge-cookie-text {
+  margin: 0;
+  font-size: 13px;
+  line-height: 1.55;
+  color: rgba(245, 241, 234, 0.72);
+  max-width: 680px;
+}
+
+.edge-cookie-policy-link {
+  display: inline-block;
+  margin-top: 8px;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: #f5f1ea;
+  text-decoration: none;
+  border-bottom: 1px solid rgba(245, 241, 234, 0.35);
+  padding-bottom: 2px;
+  transition: color 0.2s ease, border-color 0.2s ease;
+}
+
+.edge-cookie-policy-link:hover,
+.edge-cookie-policy-link:focus-visible {
+  color: #5eb5db;
+  border-color: #5eb5db;
+  outline: none;
+}
+
+.edge-cookie-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-shrink: 0;
+  flex-wrap: wrap;
+}
+
+.edge-cookie-btn {
+  appearance: none;
+  font-family: inherit;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  padding: 12px 18px;
+  border-radius: 2px;
+  cursor: pointer;
+  transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease;
+  white-space: nowrap;
+}
+
+.edge-cookie-btn:focus-visible {
+  outline: 2px solid #5eb5db;
+  outline-offset: 2px;
+}
+
+/* Equal visual prominence for Accept All and Reject Non-Essential */
+.edge-cookie-btn-primary {
+  background-color: #006696;
+  color: #f5f1ea;
+  border: 1px solid #006696;
+}
+
+.edge-cookie-btn-primary:hover {
+  background-color: #00537a;
+  border-color: #00537a;
+}
+
+.edge-cookie-btn-secondary {
+  background-color: transparent;
+  color: #f5f1ea;
+  border: 1px solid rgba(245, 241, 234, 0.35);
+}
+
+.edge-cookie-btn-secondary:hover {
+  border-color: #f5f1ea;
+  background-color: rgba(245, 241, 234, 0.08);
+}
+
+.edge-cookie-btn-subtle {
+  background-color: transparent;
+  color: rgba(245, 241, 234, 0.8);
+  border: 1px solid rgba(245, 241, 234, 0.18);
+}
+
+.edge-cookie-btn-subtle:hover {
+  color: #f5f1ea;
+  border-color: rgba(245, 241, 234, 0.45);
+}
+
+.edge-cookie-mobile-policy {
+  display: none;
+}
+
+/* ==========================================================================
+   PREFERENCES DIALOG
+   ========================================================================== */
+
+.edge-cookie-dialog {
+  position: fixed;
+  inset: 0;
+  margin: auto;
+  padding: 0;
+  width: min(640px, calc(100vw - 32px));
+  max-height: min(88vh, 760px);
+  background-color: #07131c;
+  color: #f5f1ea;
+  border: 1px solid rgba(245, 241, 234, 0.16);
+  border-radius: 4px;
+  box-shadow: 0 24px 64px rgba(0, 0, 0, 0.45);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.edge-cookie-dialog::backdrop {
+  background: rgba(2, 11, 20, 0.72);
+  backdrop-filter: blur(4px);
+}
+
+.edge-cookie-dialog-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 24px 28px 18px;
+  border-bottom: 1px solid rgba(245, 241, 234, 0.1);
+}
+
+.edge-cookie-dialog-kicker {
+  display: block;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: #5eb5db;
+  margin-bottom: 6px;
+}
+
+.edge-cookie-dialog-title {
+  margin: 0;
+  font-family: 'Cormorant Garamond', 'Playfair Display', Georgia, serif;
+  font-size: 28px;
+  font-weight: 500;
+  color: #f5f1ea;
+  line-height: 1.15;
+}
+
+.edge-cookie-dialog-close {
+  appearance: none;
+  background: transparent;
+  border: 1px solid rgba(245, 241, 234, 0.18);
+  color: #f5f1ea;
+  width: 36px;
+  height: 36px;
+  border-radius: 2px;
+  font-size: 18px;
+  line-height: 1;
+  cursor: pointer;
+  flex-shrink: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: border-color 0.2s ease, background-color 0.2s ease;
+}
+
+.edge-cookie-dialog-close:hover,
+.edge-cookie-dialog-close:focus-visible {
+  border-color: #f5f1ea;
+  background-color: rgba(245, 241, 234, 0.08);
+  outline: 2px solid #5eb5db;
+  outline-offset: 2px;
+}
+
+.edge-cookie-dialog-body {
+  padding: 20px 28px;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.edge-cookie-dialog-intro {
+  margin: 0 0 6px;
+  font-size: 13px;
+  line-height: 1.6;
+  color: rgba(245, 241, 234, 0.72);
+}
+
+.edge-cookie-category {
+  border: 1px solid rgba(245, 241, 234, 0.12);
+  border-radius: 3px;
+  padding: 16px 18px;
+  background-color: rgba(245, 241, 234, 0.02);
+}
+
+.edge-cookie-category-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 8px;
+}
+
+.edge-cookie-category-name {
+  margin: 0;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: #f5f1ea;
+}
+
+.edge-cookie-category-desc {
+  margin: 0;
+  font-size: 12.5px;
+  line-height: 1.55;
+  color: rgba(245, 241, 234, 0.68);
+}
+
+.edge-cookie-always-active {
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: #5eb5db;
+  border: 1px solid rgba(94, 181, 219, 0.35);
+  padding: 4px 10px;
+  border-radius: 2px;
+  white-space: nowrap;
+}
+
+.edge-cookie-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+  background: transparent;
+  border: 0;
+  padding: 0;
+  color: #f5f1ea;
+  font-family: inherit;
+}
+
+.edge-cookie-toggle:focus-visible {
+  outline: 2px solid #5eb5db;
+  outline-offset: 4px;
+  border-radius: 2px;
+}
+
+.edge-cookie-toggle-state {
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: rgba(245, 241, 234, 0.65);
+  min-width: 26px;
+  text-align: right;
+}
+
+.edge-cookie-toggle[aria-checked='true'] .edge-cookie-toggle-state {
+  color: #5eb5db;
+}
+
+.edge-cookie-toggle-track {
+  position: relative;
+  width: 40px;
+  height: 22px;
+  border-radius: 999px;
+  background-color: rgba(245, 241, 234, 0.18);
+  border: 1px solid rgba(245, 241, 234, 0.25);
+  transition: background-color 0.2s ease, border-color 0.2s ease;
+}
+
+.edge-cookie-toggle[aria-checked='true'] .edge-cookie-toggle-track {
+  background-color: #006696;
+  border-color: #006696;
+}
+
+.edge-cookie-toggle-thumb {
+  position: absolute;
+  top: 2px;
+  left: 2px;
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background-color: #f5f1ea;
+  transition: transform 0.2s ease;
+}
+
+.edge-cookie-toggle[aria-checked='true'] .edge-cookie-toggle-thumb {
+  transform: translateX(18px);
+}
+
+.edge-cookie-dialog-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+  padding: 18px 28px 22px;
+  border-top: 1px solid rgba(245, 241, 234, 0.1);
+  background-color: rgba(2, 11, 20, 0.4);
+}
+
+.edge-cookie-dialog-footer-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-left: auto;
+}
+
+/* ==========================================================================
+   CONSENT GATE PLACEHOLDER (FOR OPTIONAL EMBEDS)
+   ========================================================================== */
+
+.edge-consent-gate {
+  background-color: #07131c;
+  color: #f5f1ea;
+  border: 1px solid rgba(245, 241, 234, 0.14);
+  border-radius: 4px;
+  padding: 32px 24px;
+  text-align: center;
+}
+
+.edge-consent-gate-text {
+  margin: 0 0 16px;
+  font-size: 13px;
+  color: rgba(245, 241, 234, 0.78);
+}
+
+.edge-consent-gate-btn {
+  appearance: none;
+  background: transparent;
+  border: 0;
+  border-bottom: 1px solid #006696;
+  color: #f5f1ea;
+  font-family: inherit;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  padding: 6px 2px;
+  cursor: pointer;
+}
+
+.edge-consent-gate-btn:hover,
+.edge-consent-gate-btn:focus-visible {
+  color: #5eb5db;
+  outline: none;
+}
+
+/* ==========================================================================
+   RESPONSIVE: TABLET & MOBILE
+   ========================================================================== */
+
+@media (max-width: 960px) {
+  .edge-cookie-banner-inner {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 18px;
+  }
+
+  .edge-cookie-actions {
+    justify-content: flex-start;
+  }
+}
+
+@media (max-width: 640px) {
+  .edge-cookie-banner {
+    left: 12px;
+    right: 12px;
+    bottom: 12px;
+    padding: 18px 18px 16px;
+  }
+
+  .edge-cookie-desktop-policy {
+    display: none;
+  }
+
+  .edge-cookie-mobile-policy {
+    display: inline-block;
+    margin-top: 6px;
+    align-self: flex-start;
+  }
+
+  .edge-cookie-actions {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 8px;
+  }
+
+  .edge-cookie-btn {
+    width: 100%;
+    text-align: center;
+  }
+
+  .edge-cookie-dialog-header,
+  .edge-cookie-dialog-body,
+  .edge-cookie-dialog-footer {
+    padding-left: 18px;
+    padding-right: 18px;
+  }
+
+  .edge-cookie-dialog-footer-actions {
+    width: 100%;
+    flex-direction: column;
+    align-items: stretch;
+  }
+}

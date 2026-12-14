@@ -7,6 +7,9 @@ import SelectedWorks from './components/SelectedWorks'
 import TrustedBy from './components/TrustedBy'
 import TestimonialsSection from './components/TestimonialsSection'
 import Footer from './components/Footer'
+import { CookieConsentProvider } from './context/CookieConsentContext'
+import CookieBanner from './components/common/CookieBanner'
+import CookiePreferences from './components/common/CookiePreferences'
 
 // Lazy load secondary route bundles for optimal initial page-load performance and Core Web Vitals
 const AboutPage = lazy(() => import('./components/AboutPage'))
@@ -19,6 +22,8 @@ const ContactPage = lazy(() => import('./components/ContactPage'))
 const CareersPage = lazy(() => import('./components/CareersPage'))
 const BlogsPage = lazy(() => import('./components/BlogsPage'))
 const BlogArticlePage = lazy(() => import('./components/BlogArticlePage'))
+const CookiePolicyPage = lazy(() => import('./components/CookiePolicyPage'))
+const PrivacyPolicyPage = lazy(() => import('./components/PrivacyPolicyPage'))
 
 function normalizePath(pathname) {
   const cleaned = pathname.replace(/\/+$/, '')
@@ -124,6 +129,10 @@ export default function App() {
     PageComponent = <ContactPage />
   } else if (currentPath === '/careers') {
     PageComponent = <CareersPage />
+  } else if (currentPath === '/cookie-policy') {
+    PageComponent = <CookiePolicyPage />
+  } else if (currentPath === '/privacy-policy') {
+    PageComponent = <PrivacyPolicyPage />
   } else if (currentPath === '/blogs') {
     PageComponent = <BlogsPage />
   } else if (currentPath.startsWith('/blogs/')) {
@@ -147,10 +156,14 @@ export default function App() {
   }
 
   return (
-    <MotionConfig reducedMotion="user">
-      <Suspense fallback={<div className="page-loading-skeleton" style={{ minHeight: '100vh', background: '#F5F1EA' }} />}>
-        {PageComponent}
-      </Suspense>
-    </MotionConfig>
+    <CookieConsentProvider>
+      <MotionConfig reducedMotion="user">
+        <Suspense fallback={<div className="page-loading-skeleton" style={{ minHeight: '100vh', background: '#F5F1EA' }} />}>
+          {PageComponent}
+        </Suspense>
+      </MotionConfig>
+      <CookieBanner />
+      <CookiePreferences />
+    </CookieConsentProvider>
   )
 }
