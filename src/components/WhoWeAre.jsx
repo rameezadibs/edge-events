@@ -37,7 +37,7 @@ export default function WhoWeAre() {
       <div className="about-layout grid">
         <motion.div className="about-photography relative" {...reveal}>
           <div className="about-main-image relative overflow-hidden">
-            <img src="/home/who.png" alt="The Edge Events team collaborating on site" loading="lazy" width="1254" height="1254" />
+            <img src="https://res.cloudinary.com/zwxrzn1r/image/upload/f_auto,q_auto/who" alt="The Edge Events team collaborating on site" loading="lazy" width="1254" height="1254" />
             <div className="about-editorial-rail absolute inset-y-0 left-0 flex flex-col justify-between">
               <div className="about-process flex flex-col">
                 {['People', 'Planning', 'Details', 'Extraordinary moments'].map(label => <span key={label}>{label === 'Extraordinary moments' ? <>Extraordinary<br />moments</> : label}</span>)}
@@ -46,7 +46,7 @@ export default function WhoWeAre() {
             </div>
           </div>
           <figure className="about-detail">
-            <img src="/home/who2.png" alt="The Edge Events full team gathered together" loading="lazy" width="7008" height="4672" />
+            <img src="https://res.cloudinary.com/zwxrzn1r/image/upload/f_auto,q_auto/Gemini_Generated_Image_f739a314d0d73f01" alt="The Edge Events full team gathered together" loading="lazy" width="7008" height="4672" />
             <figcaption>Our team<br />in action</figcaption>
           </figure>
         </motion.div>

@@ -17,7 +17,7 @@ export default function AboutPage() {
     <HeroNavigation activeItem="About" onNavigate={setView} />
     <main>
       <section className="impact-hero" aria-labelledby="impact-heading">
-        <img className="impact-photo" src="/about/hero.png" alt="Host addressing an enthusiastic crowd at an open-air event" width="3600" height="2400" fetchPriority="high" />
+        <img className="impact-photo" src="https://res.cloudinary.com/zwxrzn1r/image/upload/f_auto,q_auto/hero" alt="Host addressing an enthusiastic crowd at an open-air event" width="3600" height="2400" fetchPriority="high" />
         <svg className="impact-curve" viewBox="0 0 1983 793" preserveAspectRatio="none" aria-hidden="true">
           <defs><linearGradient id="impact-ivory" x2="1" y2="1"><stop stopColor="#f6f3ee" /><stop offset="1" stopColor="#eee8df" /></linearGradient></defs>
           <path fill="url(#impact-ivory)" d="M0 0H635C599 81 578 166 587 258C597 422 660 549 805 654C688 661 580 715 506 793H0Z" />

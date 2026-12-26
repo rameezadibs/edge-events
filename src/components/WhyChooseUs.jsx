@@ -42,7 +42,7 @@ export default function WhyChooseUs() {
     <div className="why-photograph">
       <svg viewBox="0 0 1000 1000" preserveAspectRatio="none" role="img" aria-label="A grand evening event gathering under the illuminated Ain Dubai">
         <defs><clipPath id={clipId}><path d="M249 0H499C573 132 527 288 570 446C627 662 588 873 500 1000H409V437C409 184 300 95 249 0Z" /></clipPath></defs>
-        <image href="/about/why%20choose.png" x="245" y="0" width="365" height="1000" preserveAspectRatio="xMidYMid slice" clipPath={`url(#${clipId})`} />
+        <image href="https://res.cloudinary.com/zwxrzn1r/image/upload/f_auto,q_auto/why_choose" x="245" y="0" width="365" height="1000" preserveAspectRatio="xMidYMid slice" clipPath={`url(#${clipId})`} />
         <path d="M308 0C396 115 492 178 552 343" fill="none" stroke="#f5f1ea" strokeWidth="1" />
       </svg>
     </div>

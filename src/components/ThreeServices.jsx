@@ -8,7 +8,7 @@ const services = [
     number: '01',
     titleLines: ['Team Building &', 'Employee Engagement'],
     title: 'Team Building & Employee Engagement',
-    image: '/portfolio/DSC01172.JPG',
+    image: 'https://res.cloudinary.com/zwxrzn1r/image/upload/f_auto,q_auto/Gemini_Generated_Image_48eb5a7c8e913704_1',
     alt: 'Corporate team members participating in an energetic outdoor tug-of-war team-building activity in Dubai',
     description:
       'Purposeful team experiences designed to strengthen connection, collaboration, morale and employee engagement.',
@@ -17,7 +17,7 @@ const services = [
     number: '02',
     titleLines: ['Family Days &', 'Corporate Celebrations'],
     title: 'Family Days & Corporate Celebrations',
-    image: '/portfolio/JB Bros-001.jpg',
+    image: 'https://res.cloudinary.com/zwxrzn1r/image/upload/f_auto,q_auto/Gemini_Generated_Image_67e15a7084c849be_1',
     alt: 'Employees and families gathered on a sunlit lawn in front of Ain Dubai for a corporate family day celebration',
     description:
       'Thoughtfully produced company celebrations and family experiences designed to bring teams, families and communities together.',
@@ -26,7 +26,7 @@ const services = [
     number: '03',
     titleLines: ['Travel &', 'Expeditions'],
     title: 'Travel & Expeditions',
-    image: '/images/desert.jpg',
+    image: 'https://res.cloudinary.com/zwxrzn1r/image/upload/f_auto,q_auto/Gemini_Generated_Image_5a6357642fefa25a',
     alt: 'Travelers walking across golden desert dunes at sunset during a curated UAE expedition',
     description:
       'Curated journeys and destination experiences crafted with comfort, discovery and atmosphere in mind.',
@@ -35,7 +35,7 @@ const services = [
     number: '04',
     titleLines: ['Corporate Conferences &', 'Leadership Summits'],
     title: 'Corporate Conferences & Leadership Summits',
-    image: '/images/corporate.jpg',
+    image: 'https://res.cloudinary.com/zwxrzn1r/image/upload/f_auto,q_auto/Gemini_Generated_Image_44ff484d330e8d2e',
     alt: 'Corporate delegates seated in a grand conference ballroom facing a wide keynote stage in Dubai',
     description:
       'Strategic conferences, executive forums and leadership gatherings delivered with clarity, precision and seamless production.',
@@ -44,7 +44,7 @@ const services = [
     number: '05',
     titleLines: ['Government, Protocol &', 'VIP Events'],
     title: 'Government, Protocol & VIP Events',
-    image: '/home/selected1.jpeg',
+    image: 'https://res.cloudinary.com/zwxrzn1r/image/upload/f_auto,q_auto/Gemini_Generated_Image_a5e663719d67e7fa',
     alt: 'Formal UAE protocol and VIP hospitality gathering in a lantern-lit architectural hall',
     description:
       'Discreet, meticulously coordinated experiences shaped around protocol, senior stakeholders and distinguished guests.',
@@ -53,7 +53,7 @@ const services = [
     number: '06',
     titleLines: ['Awards &', 'Gala Evenings'],
     title: 'Awards & Gala Evenings',
-    image: '/images/social.jpg',
+    image: 'https://res.cloudinary.com/zwxrzn1r/image/upload/f_auto,q_auto/Gemini_Generated_Image_569c41a8b55bdbbf',
     alt: 'Candlelit formal gala evening banquet with long reflective dining tables and crystal stemware',
     description:
       'Elegant award ceremonies and gala experiences combining considered production, hospitality and memorable guest moments.',
@@ -62,7 +62,7 @@ const services = [
     number: '07',
     titleLines: ['Brand Activations &', 'Product Launches'],
     title: 'Brand Activations & Product Launches',
-    image: '/portfolio/20240214_084455.jpg',
+    image: 'https://res.cloudinary.com/zwxrzn1r/image/upload/f_auto,q_auto/Gemini_Generated_Image_9a36a87894b1b6f8',
     alt: 'Branded corporate launch and experiential presentation with wide LED wall and seated guests',
     description:
       'Immersive brand experiences and launches designed to turn products, ideas and campaigns into memorable audience interactions.',
@@ -71,7 +71,7 @@ const services = [
     number: '08',
     titleLines: ['National Day &', 'Cultural Experiences'],
     title: 'National Day & Cultural Experiences',
-    image: '/home/selected3.jpg',
+    image: 'https://res.cloudinary.com/zwxrzn1r/image/upload/f_auto,q_auto/Gemini_Generated_Image_223bc6dc8443ae38',
     alt: 'Outdoor cultural performance and heritage gathering with traditional drumming in the UAE',
     description:
       'Meaningful cultural experiences and national celebrations delivered with authenticity, creativity and respect for heritage.',
@@ -80,7 +80,7 @@ const services = [
     number: '09',
     titleLines: ['Exhibitions &', 'Experiential Events'],
     title: 'Exhibitions & Experiential Events',
-    image: '/images/services-production-warm.jpg',
+    image: 'https://res.cloudinary.com/zwxrzn1r/image/upload/f_auto,q_auto/Gemini_Generated_Image_b4b0adc16cf2aaad',
     alt: 'Purpose-built experiential exhibition structure and architectural staging with warm production lighting',
     description:
       'Purpose-built exhibition environments and experiential spaces designed to attract attention, encourage interaction and bring brands to life.',
